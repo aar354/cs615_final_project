@@ -92,7 +92,7 @@ python -m scripts.train \
   --resume outputs_11_3_3/checkpoints/class_interaction_unet/last.pt
 ```
 
-## Evaluate the selected checkpoint once
+## Evaluate the selected checkpoint 
 
 ```bash
 python -m scripts.evaluate \
@@ -106,7 +106,6 @@ python -m scripts.evaluate \
     video55/frame_580_endo
 ```
 
-Never tune the model after inspecting test results.
 
 ## Code organization
 
